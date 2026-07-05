@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Last Summer 𓄿</title>
+  <meta name="description" content="Last Summer - koyu, premium ve sinematik kafe deneyimi." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div class="grain"></div>
+  <div class="cursor-glow"></div>
+
+  <header class="site-header" id="top">
+    <nav class="navbar">
+      <a href="#top" class="brand">
+        <span class="brand-mark">
+          <img src="assets/karga.jpg" alt="Last Summer karga logosu" />
+        </span>
+
+        <span>
+          <strong>Last Summer</strong>
+          <small>Kargalar yapılan iyiliği unutmaz.</small>
+        </span>
+      </a>
+
+      <button class="menu-toggle" aria-label="Menüyü aç/kapat">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="nav-links">
+        <a href="#story">Hikaye</a>
+        <a href="#signature">İmzalar</a>
+        <a href="#menu">Menü</a>
+        <a href="#contact">İletişim</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section">
+      <div class="hero-bg-orb orb-one"></div>
+      <div class="hero-bg-orb orb-two"></div>
+
+      <div class="hero-content reveal">
+        <p class="eyebrow">SON YAZ ESİNTİSİ</p>
+
+        <h1>Kahve, gece ve unutulmayan bir yaz hikayesi.</h1>
+
+        <p class="hero-text">
+          “Her gün bir kere hatırlar mısın beni? Her hatırladığında bir kere gülümser misin, kimseye belli etmeden?”
+        </p>
+
+        <div class="hero-actions">
+          <a class="btn primary" href="#menu">Menüyü Keşfet</a>
+          <a class="btn ghost" href="#story">Hikayemiz</a>
+        </div>
+
+        <div class="hero-stats">
+          <div>
+            <strong>20+</strong>
+            <span>Özel reçete</span>
+          </div>
+
+          <div>
+            <strong>7</strong>
+            <span>İmza kahve</span>
+          </div>
+
+          <div>
+            <strong>35</strong>
+            <span>Sinematik konsept</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal delay-1">
+        <div class="hero-photo-frame">
+          <img src="assets/Latte.jpg" alt="Last Summer Latte" class="hero-main-photo" />
+          <img class="crow-hero" src="assets/karga.jpg" alt="Karga sembolü" />
+          <div class="hero-photo-overlay"></div>
+        </div>
+      </div>
+
+      <a class="scroll-indicator" href="#story">
+        <span></span>
+        Aşağı Kaydır
+      </a>
+    </section>
+
+    <section class="section story" id="story">
+      <div class="section-heading reveal">
+        <p class="eyebrow">LAST SUMMER STORY</p>
+        <h2>Mekanın adını Last Summer koyuyoruz savcının kızı.</h2>
+      </div>
+
+      <div class="story-grid">
+        <article class="glass-card reveal">
+          <span class="card-number">01</span>
+          <h3>Sinematik konsept</h3>
+          <p>
+            Yaz bitmiş gibi görünür; ama Last Summer’da her fincan, geceye kalan
+            son sahne gibi içilir. Koyu ışık, sıcak masa, güçlü aroma.
+          </p>
+        </article>
+
+        <article class="glass-card reveal delay-1">
+          <span class="card-number">02</span>
+          <h3>Karga sembolü</h3>
+          <p>
+            Karga, kendisine yapılan bir iyiliği asla unutmayan ve hayatı boyunca
+            bağlarını koruyan bir canlının ömürlük sadakatini ve sarsılmaz vefasını simgeler.
+          </p>
+        </article>
+
+        <article class="glass-card reveal delay-2">
+          <span class="card-number">03</span>
+          <h3>Özel reçeteler</h3>
+          <p>
+            Klasik kahveleri alıp amber şuruplar, bitter dokular ve kremamsı
+            aromalarla Last Summer’a özel hale getiriyoruz.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section signature" id="signature">
+      <div class="split">
+        <div class="section-heading reveal">
+          <p class="eyebrow">SIGNATURE DRINK</p>
+          <h2>Latte</h2>
+
+          <a class="btn primary" href="#contact">Rezervasyon Yap</a>
+        </div>
+
+        <div class="signature-card reveal delay-1">
+          <div class="badge">Popüler</div>
+
+          <div class="signature-image">
+            <img src="assets/Latte.jpg" alt="Raven Mocha" />
+          </div>
+
+          <h3>Latte</h3>
+          <strong>₺130</strong>
+        </div>
+      </div>
+    </section>
+
+    <section class="section menu-section" id="menu">
+      <div class="section-heading center reveal">
+        <p class="eyebrow">PREMIUM MENU</p>
+        <h2>Kahveler ☕</h2>
+      </div>
+
+      <div class="menu-tabs reveal">
+        <button class="tab active" data-filter="all">Tümü</button>
+        <button class="tab" data-filter="coffee">Sıcak</button>
+        <button class="tab" data-filter="cold">Soğuk</button>
+        <button class="tab" data-filter="dessert">Tatlı</button>
+      </div>
+
+      <div class="menu-grid">
+        <article class="menu-card reveal" data-category="coffee">
+          <div class="drink-photo">
+            <img src="assets/turkish-coffe.jpg" alt="Türk Kahvesi" />
+          </div>
+
+          <div>
+            <h3>Türk Kahvesi</h3>
+            <p>Geleneksel köpük, yoğun aroma ve Last Summer sunumu.</p>
+          </div>
+
+          <strong>₺120</strong>
+        </article>
+
+        <article class="menu-card reveal delay-1" data-category="coffee">
+          <div class="drink-photo">
+            <img src="assets/hot-chocolate.jpg" alt="Sıcak Çikolata" />
+          </div>
+
+          <div>
+            <h3>Sıcak Çikolata</h3>
+            <p>Kremamsı doku, yoğun kakao ve sıcak premium lezzet.</p>
+          </div>
+
+          <strong>₺145</strong>
+        </article>
+
+        <article class="menu-card reveal delay-1" data-category="coffee">
+          <div class="drink-photo">
+            <img src="assets/hot-cappuccino.jpg" alt="Cappuccino" />
+          </div>
+
+          <div>
+            <h3>Cappuccino</h3>
+            <p>Espresso, süt köpüğü ve dengeli kahve aroması.</p>
+          </div>
+
+          <strong>₺145</strong>
+        </article>
+
+        <article class="menu-card reveal delay-2" data-category="coffee">
+          <div class="drink-photo">
+            <img src="assets/Latte.jpg" alt="Latte" />
+          </div>
+
+          <div>
+            <h3>Latte</h3>
+            <p>Yumuşak içim, süt kreması ve zarif kahve dokusu.</p>
+          </div>
+
+          <strong>₺130</strong>
+        </article>
+
+        <article class="menu-card reveal" data-category="cold">
+          <div class="drink-photo">
+            <img src="assets/ice-americano.jpg" alt="Ice Americano" />
+          </div>
+
+          <div>
+            <h3>Ice Americano</h3>
+            <p>Buz, espresso ve ferahlatıcı sade kahve deneyimi.</p>
+          </div>
+
+          <strong>₺135</strong>
+        </article>
+
+        <article class="menu-card reveal delay-1" data-category="cold">
+          <div class="drink-photo">
+            <img src="assets/ice-white-mocha.jpg" alt="Ice White Mocha" />
+          </div>
+
+          <div>
+            <h3>Ice White Mocha</h3>
+            <p>Beyaz çikolata, espresso, buz ve yumuşak krema.</p>
+          </div>
+
+          <strong>₺150</strong>
+        </article>
+
+        <article class="menu-card reveal delay-2" data-category="dessert">
+          <div class="drink-photo dessert-placeholder">
+            <div class="dessert-art"></div>
+          </div>
+
+          <div>
+            <h3>Noir Cheesecake</h3>
+            <p>Kakao taban, krem peynir ve siyah frenk üzümü sosu.</p>
+          </div>
+
+          <strong>₺160</strong>
+        </article>
+      </div>
+    </section>
+
+    <section class="section reservation" id="contact">
+      <div class="reservation-card reveal">
+        <div>
+          <p class="eyebrow">VISIT US</p>
+          <h2>Son yazı bir kahveyle tekrar başlat.</h2>
+          <p>
+            Açılış: 09:00 · Kapanış: 00:30<br />
+            Adres: Sahil Caddesi No: 19, Kocaeli
+          </p>
+        </div>
+
+        <form class="contact-form">
+          <input type="text" placeholder="Ad Soyad" required />
+          <input type="tel" placeholder="Telefon" required />
+
+          <select required>
+            <option value="">Masa tercihi</option>
+            <option>Pencere kenarı</option>
+            <option>Karga duvarı</option>
+            <option>Sessiz çalışma alanı</option>
+          </select>
+
+          <button class="btn primary" type="submit">Rezervasyon Gönder</button>
+          <small class="form-note"></small>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a href="#top" class="brand footer-brand">
+      <span class="brand-mark">
+        <img src="assets/karga.jpg" alt="Last Summer karga logosu" />
+      </span>
+
+      <span>
+        <strong>Last Summer</strong>
+        <small>Premium Coffee House</small>
+      </span>
+    </a>
+
+    <p>© 2026 Last Summer. Unutulmaz, tekrar bekleriz.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
